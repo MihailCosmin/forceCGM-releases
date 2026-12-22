@@ -1,0 +1,14 @@
+forceCGM licence terms
+
+Copyright (c) 2026 MIHAIL-COSMIN MUNTEANU S.R.L. and its licensors. All rights reserved.
+
+forceCGM is proprietary software. It is licensed, not sold.
+
+forceCGM is a component of the force applications. It may be installed and used only as part of a
+force application for which you hold a valid licence, and only under the licence terms of that
+application. These terms give no other right: without such a licence you may not use forceCGM, and
+you may not use it on its own, give it to anyone else, or remove or work around its app lock.
+
+The open-source components contained in forceCGM are licensed under their own licences. Their texts
+are in the files THIRD_PARTY_LICENSES.md and RUST_CRATE_LICENSES.txt that come with the software.
+Nothing in these terms limits the rights you have under those licences.
