@@ -32,6 +32,7 @@ the MSI and the program are signed.
 - Problems and feature requests: [open an issue](https://github.com/MihailCosmin/forceCGM-releases/issues/new/choose).
   Do not attach confidential drawings: issues are public.
 - Private questions: support@forceips.com or https://forceips.com
-- Security problems: see [SECURITY.md](SECURITY.md).
+- Security problems: see [SECURITY.md](SECURITY.md). Security fixes for at least 5 years from the release date
+  of each version.
 
 Copyright (c) 2026 MIHAIL-COSMIN MUNTEANU S.R.L. and its licensors. All rights reserved.
